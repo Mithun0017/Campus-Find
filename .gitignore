@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+client/dist/
+client/.vite/
+
+# runtime data (SQLite database + uploaded images are yours, not source)
+server/data/
+server/uploads/
+
+# env
+.env
+.env.*
+!.env.example
+*.local
+
+# logs & os noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editors
+.idea/
+.vscode/
+*.swp
