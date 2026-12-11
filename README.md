@@ -78,8 +78,8 @@ It is a complete, runnable full-stack project: a REST API (Node + Express + SQLi
 
 ```bash
 # 1. Clone
-git clone https://github.com/Mithun0017/campus-find.git
-cd campus-find
+git clone https://github.com/Mithun0017/Campus-Find.git
+cd Campus-Find
 
 # 2. Install server + client dependencies
 npm run setup
