@@ -293,15 +293,6 @@ Copy `server/.env.example` to `server/.env` to override defaults (read from the 
 | `VITE_API_URL` | same origin | Client-only: point the SPA at a different API host |
 | `VITE_PROXY_TARGET` | `http://localhost:4000` | Client-only: Vite dev proxy target |
 
-## 🧪 Testing
-
-```bash
-npm start      # terminal 1 (or: npm run build && npm start)
-npm test       # terminal 2
-```
-
-The smoke test covers health and metadata, registration and duplicate prevention, listing creation, verification-answer privacy, claim submission and approval, and test-listing cleanup.
-
 ## 🛠️ Troubleshooting
 
 | Problem | Fix |
@@ -318,21 +309,6 @@ The smoke test covers health and metadata, registration and duplicate prevention
 - Configure `CORS_ORIGINS` for approved browser origins.
 - Bootstrap the first administrator with `INITIAL_ADMIN_EMAIL` and `INITIAL_ADMIN_PASSWORD`.
 - Permissions, scoping, input validation and ownership checks are all enforced server-side.
-
-## 🗺️ Roadmap
-
-- [ ] Email / push notifications
-- [ ] Image-based similarity matching
-- [ ] Multi-campus support
-- [ ] Docker setup
-
-## 🤝 Contributing
-
-Issues and pull requests are welcome. Fork the repo, create a feature branch, and open a PR with a clear description.
-
-## 📄 License
-
-Released under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
